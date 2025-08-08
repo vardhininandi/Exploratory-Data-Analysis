@@ -1,0 +1,10 @@
+This work performs Exploratory Data Analysis(EDA) for the given Titanic dataset.
+Libraries such as pandas, seaborn and matplotlib are used to perform and complete the assigned task.
+In this program the columns containing huge number of missing values were dropped, and certain missing values were filled using mean or median.
+A number of graphs were plot to show the distribution and count of survivals against certain parameters.
+The following types of graphs have been plotted: 
+Count plot
+Histograms
+Violin plot
+Box plot
+Correlation Heatmap
